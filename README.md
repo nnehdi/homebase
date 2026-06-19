@@ -7,12 +7,13 @@ coding agents the file-first way: the files are the work, the chat just steers.
 
 From the essay [**Outgrowing the Chat Box**](ARTICLE_URL).
 
+It's really one file: a context file that sets how you and the agent work.
+
 ## Setup
 
-1. Clone this repo — it's your homebase.
-2. Point Claude Code (or any agent) and a Markdown editor like Obsidian at the folder.
-3. Read `CLAUDE.md` (same as `AGENT.md`) — the always-on context that sets how you work.
-4. A folder per project, a file for everything. Go.
+1. Drop `CLAUDE.md` (for Claude Code) or `AGENT.md` (for other agents) into the root of your homebase folder.
+2. Point that agent and a Markdown editor like Obsidian at the folder.
+3. A folder per project, a file for everything. Go.
 
 ## The idea
 
